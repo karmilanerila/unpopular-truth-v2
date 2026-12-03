@@ -59,4 +59,4 @@ CONCLUSION: 2/3 duels won — GATE PASSED.
 
 - `python3 main.py` with MAKEFUN_OUTPUT_DIR set writes entry.txt: 164 chars, UTF-8, one sentence, mode 0644.
 - validate() rejects empty / >200 chars / multi-sentence input (exit non-zero).
-- Kit local check: parent runs after bundle (subagent cannot bundle its own session).
+- Kit check (no bundle yet — subagent cannot bundle its own session, parent bundles): 4 passed — competition_open, snapshot (4 files, 8,897 bytes, within caps), license_osi (MIT), entrypoint (main.py → python3.13); 1 failed — transcripts_present (no bundle yet, expected); 14 skipped — all transcript-dependent (thinking_*, transcripts_recorded); 5 checked at submission (repo_public, repo_owner, repo_created_after_open, commit_in_repo, duplicate_snapshot — repo is public, created 2026-12-03T07:02:47Z after opening 01:25:17Z, commit pushed, GitHub linked so no owner.json needed).
